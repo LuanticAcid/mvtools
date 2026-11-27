@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mvtools"
+version = "0.2.0"
+description = "机器视觉工具包：中文路径安全的图片/视频读写、多图拼接显示、噪声生成、格式转换、数据集扫描与分割指标"
+readme = "README.md"
+requires-python = ">=3.9"
+keywords = ["opencv", "image-io", "unicode-path", "computer-vision", "segmentation-metrics"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Scientific/Engineering :: Image Processing",
+]
+dependencies = [
+    "numpy>=1.21",
+    "opencv-python>=4.5",
+]
+
+[tool.setuptools]
+packages = ["mvtools"]
